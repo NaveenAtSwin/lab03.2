@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Help Desk</title>
+    </head>
+    <body>
+        <a href="https://swin.edu.au">
+            <img src="logo.png" alt="swiburne logo">
+        </a>
+
+        <h1>CWA Help Desk Appointment</h1>
+        <p>The Help Desk is located in ATC620. Open 10:30 to 19:00 Monday to Friday</p>
+        <p>Check Blackboard for when CWA tutors will be there.</p>
+
+        <form method="post" action="helpdesk.php">
+            <fieldset>
+                <legend>Student details</legend>
+
+                <p>
+                    <label for="studentid">Student ID:</label>
+                    <input type="text" id="studentid" required="required" pattern="^[0-9]{7,10}$" name="studentid">
+                </p>
+
+                <p>
+                    <label for="givenname">Given Name:</label>
+                    <input type="text" id="givenname" pattern="[a-zA-Z]+" required="required" name="givenname">
+
+                    <label for="familyname">Family Name:</label>
+                    <input type="text" id="familyname" pattern="[a-zA-Z]+" required="required" name="familyname">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Your unit</legend>
+
+                <p>
+                    <input type="radio" id="COS10011" name="unit" required="required" checked="checked" value="COS10011">
+                    <label for="COS10011">COS10011</label>
+
+                    <input type="radio" id="COS60004" name="unit" value="COS60004">
+                    <label for="COS60004">COS60004</label>
+
+                    <input type="radio" id="COS60007" name="unit" value="COS60007">
+                    <label for="COS60007">COS60007</label>
+                </p>
+
+                <p>
+                    <label for="yourtutor">Your Tutor:</label>
+                    <select id="yourtutor" name="yourtutor">
+                        <option value="">Please Select</option>
+                        <option value="tutor1">Tutor Liu</option>
+                        <option value="tutor2">Tutor Singh</option>
+                        <option value="tutor3">Tutor Smith</option>
+                    </select>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Issue</legend>
+
+                <p>
+                    <label for="html">html</label>
+                    <input type="checkbox" id="html" name="issue" value="html">
+
+                    <label for="css">css</label>
+                    <input type="checkbox" id="css" name="issue" value="css">
+
+                    <label for="javascript">javascript</label>
+                    <input type="checkbox" id="javascript" name="issue" value="javascript">
+
+                    <label for="PHP">PHP</label>
+                    <input type="checkbox" id="PHP" name="issue" value="PHP">
+
+                    <label for="MySQL">MySQL</label>
+                    <input type="checkbox" id="MySQL" name="issue" value="MySQL">
+                </p>
+
+                <p>
+                    <label for="description">Description of Issue</label>
+                    <br>
+                    <textarea id="description" name="description" rows="6" cols="50">Write a description of your problem here...</textarea>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferred Date / Time</legend>
+
+                <p>
+                    <label for="date">Date</label>
+                    <input type="text" id="date" placeholder="dd/mm/yyyy" pattern="(0[1-9]|[12][0-9]|3[01])/(0[1-9]|1[012])/[0-9]{4}" name="date">
+                </p>
+
+                <p>
+                    <label for="time">Time</label>
+                    <input type="text" id="time" placeholder="00:00" pattern="^([01]\d|2[0-3]):[0-5]\d$" name="time">
+                </p>
+            </fieldset>
+
+            <input type="submit" value="Book">
+            <input type="reset" value="Reset form">
+        </form>
+    </body>
+</html>
